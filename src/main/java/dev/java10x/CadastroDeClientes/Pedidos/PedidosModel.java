@@ -27,7 +27,7 @@ public class PedidosModel {
     private String status;
     private String descricao;
 
-    // Um pedido só pode ter um cliente
+    // Vários pedidos só podem ter um cliente
     @ManyToOne
     @JoinColumn(name = "clientes_id") // Foreing Key ou chave estrangeira
     @JsonIgnore

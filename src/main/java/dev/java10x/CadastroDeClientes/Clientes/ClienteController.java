@@ -15,7 +15,7 @@ public class ClienteController {
     }
 
     @GetMapping("/boasvindas") // pegar informações
-    public String boasvindas(){
+    public String boasVindas(){
         return "Essa é a minha primeira mensagem nessa rota";
     }
 
@@ -39,9 +39,9 @@ public class ClienteController {
 
 
     // Alterar dados dos Clientes (UPDATE)
-    @PutMapping("/alterarID")
-    public String alterarClientesPorId(){
-        return "Alterar Cliente por ID";
+    @PutMapping("/alterar/{id}")
+    public ClienteModel alterarClientesPorId(@PathVariable Long id, @RequestBody ClienteModel clienteAtualizado){
+        return clienteService.atualizarNinja(id, clienteAtualizado);
     }
 
     // Deletar ClienteS (DETELE)

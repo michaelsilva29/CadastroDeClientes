@@ -10,7 +10,7 @@ import lombok.NoArgsConstructor;
 
 import java.util.List;
 
-// Entity ele transforma uma claase em uma entidade do banco e dados
+// Entity ele transforma uma classe em uma entidade do banco e dados
 // JPA = Java Persistence API
 @Entity
 @Table(name = "tb_cadastro_de_clientes")
